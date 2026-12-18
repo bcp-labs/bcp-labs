@@ -22,7 +22,7 @@ I'm a Senior Customer Success Manager with 10 years in healthcare SaaS, based in
 
 | Project | What it is | Status |
 |---|---|---|
-| Claude skills toolkit | A growing set of Claude skills for healthcare work, such as code lookups, claim and integration troubleshooting and plain-English explainers | In progress |
+| [Claude healthcare skills](https://github.com/bcp-labs/claude-healthcare-skills) | A growing set of Claude skills for healthcare work. The first one drafts ICD-10 codes from a SOAP note and validates every code against a live code set | First skill live |
 | Pulse | An account health-score model in SQL and Python with a fictional dataset, plus drafted next actions a CSM approves | Planned |
 | Price Check | A grocery price book that normalizes unit prices, tracks sales cycles and costs out recipes | Planned |
 
