@@ -26,6 +26,8 @@ I'm an Implementation Consultant with 10 years in healthcare SaaS, based in San 
 | Pulse | An account health-score model in SQL and Python with a fictional dataset, plus drafted next actions a CSM approves | Planned |
 | Price Check | A grocery price book that normalizes unit prices, tracks sales cycles and costs out recipes | Planned |
 
+Beyond these repos, I'm building internal tooling that turns high-volume alerts into short, actionable Slack posts for support teams. Not public.
+
 I keep a human in the loop on anything that touches money, accounts or customers. Automation should handle the grind, and the person should make the call.
 
 ### Beyond the keyboard
