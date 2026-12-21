@@ -1,6 +1,6 @@
 ### Hi, I'm Brett
 
-I'm a Senior Customer Success Manager with 10 years in healthcare SaaS, based in San Francisco. I like turning messy, manual work into tools people actually use, and I build most of them with Claude as my coding partner.
+I'm an Implementation Consultant with 10 years in healthcare SaaS, based in San Francisco. I like turning messy, manual work into tools people actually use, and I build most of them with Claude as my coding partner.
 
 **bcp-labs** is where I put the side projects.
 
