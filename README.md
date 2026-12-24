@@ -23,7 +23,7 @@ I'm an Implementation Consultant with 10 years in healthcare SaaS, based in San 
 | Project | What it is | Status |
 |---|---|---|
 | [Claude healthcare skills](https://github.com/bcp-labs/claude-healthcare-skills) | A growing set of Claude skills for healthcare work. The first one drafts ICD-10 codes from a SOAP note and validates every code against a live code set | First skill live |
-| Pulse | An account health-score model in SQL and Python with a fictional dataset, plus drafted next actions a CSM approves | Planned |
+| [Pulse](https://github.com/bcp-labs/pulse) | An account health tool that ranks accounts by risk, explains each score and drafts next actions a CSM approves. Built around one idea: volume is different from risk | Design stage |
 | Price Check | A grocery price book that normalizes unit prices, tracks sales cycles and costs out recipes | Planned |
 
 Beyond these repos, I'm building internal tooling that turns high-volume alerts into short, actionable Slack posts for support teams. Not public.
