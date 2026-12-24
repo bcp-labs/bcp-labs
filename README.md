@@ -26,7 +26,7 @@ I'm an Implementation Consultant with 10 years in healthcare SaaS, based in San 
 | [Pulse](https://github.com/bcp-labs/pulse) | An account health tool that ranks accounts by risk, explains each score and drafts next actions a CSM approves. Built around one idea: volume is different from risk | Design stage |
 | Price Check | A grocery price book that normalizes unit prices, tracks sales cycles and costs out recipes | Planned |
 
-Beyond these repos, I'm building internal tooling that turns high-volume alerts into short, actionable Slack posts for support teams. Not public.
+Also planned: a personal tool that turns public CMS updates into short, actionable Discord posts.
 
 I keep a human in the loop on anything that touches money, accounts or customers. Automation should handle the grind, and the person should make the call.
 
