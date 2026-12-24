@@ -23,7 +23,7 @@ I'm an Implementation Consultant with 10 years in healthcare SaaS, based in San 
 | Project | What it is | Status |
 |---|---|---|
 | [Claude healthcare skills](https://github.com/bcp-labs/claude-healthcare-skills) | A growing set of Claude skills for healthcare work. The first one drafts ICD-10 codes from a SOAP note and validates every code against a live code set | First skill live |
-| [E-prescribing watch](https://github.com/bcp-labs/erx-watch) | Posts new federal e-prescribing rules to Discord with the effective date, an AI-drafted plain-English summary and a link to the official source | Live |
+| [Healthcare watch](https://github.com/bcp-labs/healthcare-watch) | Daily Discord alerts on e-prescribing rules and CMS payment, billing and quality program changes, with effective dates, AI-drafted plain-English summaries and links to official sources | Live |
 | [Pulse](https://github.com/bcp-labs/pulse) | An account health tool that ranks accounts by risk, explains each score and drafts next actions a CSM approves. Built around one idea: volume is different from risk | Design stage |
 | Price Check | A grocery price book that normalizes unit prices, tracks sales cycles and costs out recipes | Planned |
 
